@@ -1,7 +1,7 @@
 package = "lua-resty-nacos"
 version = "0.02"
 source = {
-   url = "git://github.com/kuweiguge/lua-resty-nacos",
+   url = "https://github.com/kuweiguge/lua-resty-nacos",
    tag = "v0.02"
 }
 description = {
@@ -16,6 +16,7 @@ dependencies = {
 build = {
    type = "builtin",
    modules = {
-      ["resty.nacos"] = "lib/resty/nacos.lua"
+      ["resty.nacos"] = "lib/resty/nacos.lua",
+      ["resty.httpUtils"] = "lib/resty/httpUtils.lua"
    }
 }
